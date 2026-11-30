@@ -8,6 +8,7 @@
 # Boolean type: bool
 # Set data types: set, frozenset
 
+#list []
 values = [1, 2, 'Mohit', 4, 5]
 
 print(values[3])
@@ -20,3 +21,24 @@ values.insert(3, 'Adhiya')
 print(values)
 values.append('End')
 print(values)
+
+# to replace existing values
+values[2] = 'MOHIT'
+print(values)
+# to delete values
+del values[0]
+print(values)
+
+# Tuples() : It is immutable cannot be edited
+val  = (1 ,2 , 'Mohit',4.5)
+print(val)
+
+# val[2] = 'MOHIT'
+
+# Dictionary {key:value}
+dic = {'a': 2, 'b': 3, 'c': 4, 4: 'Hello World', 'd':'test'}
+print(dic[4])
+print(dic['a'])
+print(dic['b'])
+print(dic['c'])
+
